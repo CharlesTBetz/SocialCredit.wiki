@@ -1,5 +1,15 @@
+= Overview
+
 Social Credit Rating is a working name for this project. It is intended to be:
 
 _An always-on coach to help your daily economic decisions reflect both your social values and the realities of your life._
+
+== Rationale
+
+As of this writing in December 2016, progressive electoral politics is in crisis. The prospects for Democrats in 2018 are doubly grim; it is a non-presidential year which depresses turnout and Senate map is so bleak that a filibuster-proof Republican Senate majority is distinct. 
+
+ 
+
+
 
 
