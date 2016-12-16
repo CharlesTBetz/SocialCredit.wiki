@@ -36,10 +36,11 @@ The app would cover both channel (e.g. Target the retailer) as well as product (
 
 To generate the corporate social credit rating, we would use:
 
-* social screening data from investing firms (see http://www.alternet.org/culture/how-guide-christian-oriented-retailers-could-backfire-big-time)
+* social screening data from investing firms 
 * political contribution data
 * voter scorecards
 * interlocking directorate data (http://www2.ucsc.edu/whorulesamerica/[whorulesamerica] & similar data sets)
+* legal (criminal & civil) and regulatory action data
 * corporate and investment firm ownership 
 * physical property ownership
 * text analytics on news sites & social media sentiment
@@ -122,9 +123,13 @@ App could be tuned for degree of intrusiveness. Everything from once a year audi
 
 Governance
 
+== strategy
+Start in a city...?
+
 == References (deeper reading)
 
 * How to Measure Anything
 * Nudge
 
 need more on behavioral econ, neurosci, etc
+
