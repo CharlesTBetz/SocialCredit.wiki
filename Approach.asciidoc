@@ -42,3 +42,59 @@ physical property ownership
 text analytics on news sites & social media sentiment
 mobile geolocation/geofencing
 transactional activity as seen in contactless e-receipts, email, scanned documents, and on aggregator sites such as Mint.com & Creditkarma
+
+
+Intellectual Influences
+Books:
+Nudge
+How to Measure Anything
+
+Related efforts
+Chinese program - see http://www.progressivestoday.com/are-you-a-good-citizen-china-to-issue-its-people-a-social-rating-based-on-collection-of-big-data/
+http://www.alternet.org/culture/how-guide-christian-oriented-retailers-could-backfire-big-time
+
+The philosophy (how to market this)
+Some will cringe at talk of credit rating, marketing, social media, apps. The argument is yes, we *are* using the master’s tools. turning the lemons we’ve been given (alienation, atomization) into something better. 
+
+We're using our own data - privacy & control
+
+There are few or no fatal flaws. Scoring is weighted and aggregated with an algorithm. Just like a real credit rating. This is the only way we can help people w/decisions like "Target vs Wal-Mart."
+
+Deeper philosophy
+This is a progressive app. We believe that:
+
+- Human existence is a good thing
+- The human race is worth saving
+- We should seek the greatest good of the greatest number
+- The UN Declaration of Human Rights is a good starting point
+- Global warming is an existential threat
+- Wealth and income inequality have reached unacceptable ratios
+- The US has an unpaid debt to its black citizens
+- The human race thrives when women are empowered
+- Racism, sexism, homophobia, and other forms of structural oppression are to be opposed
+
+We are opposed to:
+
+- The Republican Party of the US and its supporters
+- Charles and David Koch and their political network
+
+We believe that the opportunity is asymmetric. There will probably be a right wing copycat. But it will not be as numerous or effective. 
+
+Not interested in a values-free app. 
+
+Scenario
+
+So, you shop somewhere. The business you just patronized thinks they have a “new customer” and they value this highly. Creating new customers is expensive, 7x more than retaining a customer. 
+
+However, you get an email from the app saying, “We noticed you purchased X from Y. Did you know…"
+
+You advise the merchant (or not) of your intent not to do further business w/them. 
+
+Or, you can ask the app to examine a potential purchase, just as Evernote can clip, you could clip a potential page with your purchases teed up and get feedback in a few minutes on the implications of your purchases. 
+
+Or right click on a product or brand in a browser.
+
+Looking for a coffee shop? Let the app know. "Starbucks is right here, but I recommend a locally owned shop half a block further down."
+
+What do we hope to get out of it? 
+Hypothesis: The aggregating economic decisions of even 20 million consumers, if nudged towards an end, could have a big impact on the market. Competition at the margins could drive corporate behavior. P&L managers scratching for that 0.25 basis point increase lose their bonus (!!) Could start to move stock valuations and bring pressure to bear on the 1% where it hurts.  LEVERAGE.
