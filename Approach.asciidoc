@@ -113,7 +113,7 @@ The consumer would also have a social credit rating, driven by their economic in
 
 * direct transactional data from their banks & credit cards (Quicken and many others have pioneered the techniques here)
 * contactless e-receipts
-* email (e.g. TripIt scans emails and harvests travel information)
+* email (e.g. the way TripIt scans emails and harvests travel information)
 * scanned documents
 * aggregator sites such as Mint.com & Creditkarma
 
