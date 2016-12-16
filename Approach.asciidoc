@@ -98,3 +98,18 @@ Looking for a coffee shop? Let the app know. "Starbucks is right here, but I rec
 
 What do we hope to get out of it? 
 Hypothesis: The aggregating economic decisions of even 20 million consumers, if nudged towards an end, could have a big impact on the market. Competition at the margins could drive corporate behavior. P&L managers scratching for that 0.25 basis point increase lose their bonus (!!) Could start to move stock valuations and bring pressure to bear on the 1% where it hurts.  LEVERAGE.
+
+Need views of economic & market professionals on this hypothesis. 
+
+The business model
+Advertising-based, sliding scale based on credit rating.
+Your credit rating appears on your ad. 
+We’ll take money from anyone, Even the Kochs with their 000 social credit score. They pay proportionately… ;-)
+
+UX philosophy
+Parameterized - people can tune for non-core concerns. 
+
+Notes
+Saw a Dykes to Watch Out For with Mo bemoaning how hard it was to keep track of what not to buy - searching for it
+
+Governance
