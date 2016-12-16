@@ -1,3 +1,9 @@
+== Hypothesis
+
+The aggregating economic decisions of even 20 million consumers, if nudged towards an end, could have a big impact on the market. Competition at the margins could drive corporate behavior. P&L managers scratching for that 0.25 basis point increase lose their bonus. Could start to move stock valuations and bring pressure to bear on the 1% where it hurts.  Leverage.
+
+Need views of economic & market professionals on this hypothesis. 
+
 == The problem with "vote with your dollar."
 
 * “I try to shop responsibly but it’s so hard"
@@ -90,7 +96,7 @@ We are opposed to:
 In order for the app to work, we will have to quantify these values. 
 
 
-Scenario
+== Scenario
 
 So, you shop somewhere. The business you just patronized thinks they have a “new customer” and they value this highly. Creating new customers is expensive, 7x more than retaining a customer. 
 
@@ -104,12 +110,8 @@ Or right click on a product or brand in a browser.
 
 Looking for a coffee shop? Let the app know. "Starbucks is right here, but I recommend a locally owned shop half a block further down."
 
-What do we hope to get out of it? 
-Hypothesis: The aggregating economic decisions of even 20 million consumers, if nudged towards an end, could have a big impact on the market. Competition at the margins could drive corporate behavior. P&L managers scratching for that 0.25 basis point increase lose their bonus (!!) Could start to move stock valuations and bring pressure to bear on the 1% where it hurts.  LEVERAGE.
 
-Need views of economic & market professionals on this hypothesis. 
-
-The business model
+== The business model
 Advertising-based, sliding scale based on credit rating.
 Your credit rating appears on your ad. 
 We’ll take money from anyone, Even the Kochs with their 000 social credit score. They pay proportionately… ;-)
