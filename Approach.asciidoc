@@ -21,8 +21,7 @@ You advise the merchant (or not) of your intent not to do further business w/the
 
 Or, you can ask the app to examine a potential purchase, just as Evernote can clip, you could clip a potential page with your purchases teed up and get feedback in a few minutes on the implications of your purchases. Or right click on a product or brand in a browser.
 
-Looking for a coffee shop? Let the app know. "Starbucks is right here, but I recommend a locally owned shop half a block further down." 
-
+Looking for a coffee shop? Let the app know. "Starbucks is right here, but I recommend a locally owned shop half a block further down." Pull into a local Exxon? "There is a locally-owned gas station that sources from Shell two blocks down." 
 
 == User stories:
 
@@ -40,11 +39,14 @@ The app is an always-on coach to help you make better economic decisions, reflec
 
 == Key assumptions
 
-There are distinctions within the 1%. Kochs, Coors, Adelsons, Marriott, vs. Ben & Jerry, Branson, Musk, Gates, Buffet. Even Coke v Pepsi. Some corporations have taken courageous stands on issues like LGBT recognition, and are being attacked from the Right for doing this. Also, there are local alternatives to be supported in many cities. We can quantify a social credit rating for the business organization aggregating and reflecting their values. It will be a 300-900 point score just like consumer credit rating. The app would cover both channel (e.g. Target the retailer) as well as product (e.g. Pringle's potato chips)
+There are distinctions within the 1%. Some are extreme right wingers who appear to favor a single-party state in the US, with no controls on corporate power, and no social safety net. Charles and David Koch and their network of right wing political funds are perhaps the pre-eminent example. Other economic leaders are more benign: Warren Buffet, Bill Gates, Elon Musk. At a corporate level, some corporations do take courageous stands on issues like LGBT recognition, and are attacked from the Right for doing this. Also, there are local alternatives to be supported in many cities. 
+
+We can quantify a social credit rating for the business organization aggregating and reflecting their values. It will be a 300-900 point score just like consumer credit rating. The app would cover both channel (e.g. Target the retailer) as well as product (e.g. Pringle's potato chips). By enabling people to easily apply the credit rating to their daily economic decisions, we would start to drive and exploit divisions among the wealthy, through exerting leverage via the channel they understand best.
+
+A company with a poor history of union issues, but a strong LGBT stance, is still preferable to patronize compared to a company that is bad on both, and sometimes the consumer has to choose between those limited options. Oil companies are bad, but they can be ranked as well. Perhaps it's better to buy gas at a Shell or BP station, or a local provider, and avoid the Exxon station down the street. But without analytics and a feedback mechanism, the consumer is powerless. 
 
 == Is this the same as a social screen?
-http://www.socialfunds.com/media/index.cgi/screening.htm[Social screens] are well understood. But many people don't have money to invest. This app more about daily economic decisions. Also, the concept of a "screen" is too binary. A screen is either pass or fail. We need a more nuanced approach, that aggregates various factors. A company with a poor history of union issues, but a strong LGBT stance, is still preferable to patronize compared to a company that is bad on both, and sometimes the consumer has to choose between those limited options. 
-
+http://www.socialfunds.com/media/index.cgi/screening.htm[Social screens] are well understood. But many people don't have money to invest. This app more about daily economic decisions. Also, the concept of a "screen" is too binary. A screen is either pass or fail. We need a more nuanced approach, that aggregates various factors.
 == Generating the analysis
 
 To generate the corporate social credit rating, we would use:
