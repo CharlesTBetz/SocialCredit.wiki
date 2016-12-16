@@ -85,12 +85,12 @@ If you were traveling through a small town and had to stop at the Wal-Mart, so b
 
 == Values and philosophy
 
-Unlike Buycott, we are not interested in a values-free approach. This is a progressive app. We believe that:
+In order to calculate a scalar credit rating, the application must be based on a clear set of values. Consumer credit ratings are based on a set of values such as "paying off debt reliably is good" and "seeking credit is b ad." A basic set of values for this app might be:
 
 * Human existence is a good thing
 * The human race is worth saving
 * We should seek the greatest good of the greatest number
-* The UN Declaration of Human Rights is a good starting point
+* The UN http://www.un.org/en/universal-declaration-human-rights/[Universal Declaration of Human Rights] is a good starting point
 * Education and freedom of the press are critical for democracy
 * Global warming is an existential threat
 * Wealth and income inequality have reached unacceptable ratios
@@ -103,13 +103,9 @@ We are opposed to:
 * The Republican Party of the US and its supporters
 * Charles and David Koch and their political network
 
-In order for the app to work, we will have to quantify these values. 
+In order for the app to work, we will have to quantify these values. Additionally, the application could be parameterized - people can tune for non-core concerns. Personally, I consider gun control and animal rights to be non-core; I have seen both of these issues divide progressives too many times. In the US, we need to be able to make common cause on the environment with hunters. 
 
-Additionally, the application could be parameterized - people can tune for non-core concerns. Personally, I consider gun control and animal rights to be non-core; I have seen both of these issues divide progressives too many times. In the US, we need to be able to make common cause on the environment with hunters. 
-
-_Personal note: I was involved with the early Green Party platform. This ultimately resulted in far too lengthy and non-actionable work. This app will not get bogged down in minutiae. In my view, there is great value in a simple set of core values, and diminishing value in extensive, speculative policy formulation._
-
-
+_Personal note: I was involved with the early Green Party platform. This ultimately resulted in far too lengthy and non-actionable work. This app will not get bogged down in minutiae. In my view, there is great value in a simple set of core values, and diminishing value in extensive, speculative policy formulation. If possible, the app's values should be based on existing value sets such as the http://www.un.org/en/universal-declaration-human-rights/[UN UDHR]._
 
 == The business model
 
