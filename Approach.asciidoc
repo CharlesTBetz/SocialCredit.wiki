@@ -54,7 +54,7 @@ Looking for a coffee shop? Let the app know. "Starbucks is right here, but I rec
 
 
 
-In order to calculate a scalar credit rating, the application must be based on a clear set of values. Consumer credit ratings are based on a set of values such as "paying off debt reliably is good" and "seeking credit is b ad." A basic set of values for this app might be:
+In order to calculate a scalar credit rating, the application must be based on a clear set of values. Consumer credit ratings are based on a set of values such as "paying off debt reliably is good" and "seeking credit is bad." A basic set of values for this app might be:
 
 * Human existence is a good thing
 * The human race is worth saving
