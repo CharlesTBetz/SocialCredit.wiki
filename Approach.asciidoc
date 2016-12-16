@@ -11,7 +11,6 @@
 * What if USPS is not a choice?
 * How can we calibrate a better decision? 
 
-
 == User stories:
 
 * As a user of the application, I have to choose regularly between shopping at Target and Walmart. I have no other options. I want quick and simple guidance, given my values. Are both equally  bad? How can I know? 
@@ -23,34 +22,41 @@
 * Job to be done: seeking insight into if/how their purchases reflect their values and how to improve over the next time period (week, month, year)
 
 
-The app
-Essentially, an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life
-Available as mobile or online, API, etc
-Analytics-based with strong UX focus
-App could be tuned for degree of intrusiveness.
-Everything from once a year audits of finances, to real time coaching based on geolocation or interactive examination of prospective economic activity.  
-This is less about investment. Social screens are well understood. But many people don't have money to invest. It's more about daily economic decisions. 
-Assumptions
+== The app
 
-There are distinctions within the 1%. Kochs, Coors, Adelsons, Marriott, vs. Ben & Jerry, Branson, Musk, Gates, Buffet. Even Coke v Pepsi. 
+The app is an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life. It will be available as mobile, Web, and as an API (for other applications to build off of). 
+* Analytics-based with strong UX focus
+* App could be tuned for degree of intrusiveness.
+** Everything from once a year audits of finances, to real time coaching based on geolocation or interactive examination of prospective economic activity.  
+** This is less about investment. Social screens are well understood. But many people don't have money to invest. It's more about daily economic decisions. 
 
-We can quantify a social credit rating reflecting this. 
+== Key assumptions
 
-The app would cover both channel (e.g. retailer) as well as product (e.g. potato chips)
+There are distinctions within the 1%. Kochs, Coors, Adelsons, Marriott, vs. Ben & Jerry, Branson, Musk, Gates, Buffet. Even Coke v Pepsi. We can quantify a social credit rating for the corporation reflecting this. It will be a 300-900 point score just like consumer credit ratings, unless there are IP issues with the credit bureaus on this. 
 
-We would use:
-social screening data from investing firms (see http://www.alternet.org/culture/how-guide-christian-oriented-retailers-could-backfire-big-time)
-political contribution data
-voter scorecards
-interlocking directorate data (whorulesamerica & similar data sets)
-corporate and investment firm ownership 
-physical property ownership
-text analytics on news sites & social media sentiment
-mobile geolocation/geofencing
-transactional activity as seen in contactless e-receipts, email, scanned documents, and on aggregator sites such as Mint.com & Creditkarma
+The app would cover both channel (e.g. Target the retailer) as well as product (e.g. Pringle's potato chips)
+
+To generate the corporate social credit rating, we would use:
+
+* social screening data from investing firms (see http://www.alternet.org/culture/how-guide-christian-oriented-retailers-could-backfire-big-time)
+* political contribution data
+* voter scorecards
+* interlocking directorate data (http://www2.ucsc.edu/whorulesamerica/[whorulesamerica] & similar data sets)
+* corporate and investment firm ownership 
+* physical property ownership
+* text analytics on news sites & social media sentiment
+* mobile geolocation/geofencing
+* voluntarily released tax information
+
+The consumer would also have a social credit rating, driven by their economic interactions with the corporations. To derive their social credit, we would examine their transactional activity:
+
+* direct transactional data from their banks & credit cards (Quicken and many others have pioneered the techniques here)
+* contactless e-receipts
+* email (e.g. TripIt scans emails and harvests travel information)
+* scanned documents
+* aggregator sites such as Mint.com & Creditkarma
 
 
-e.g. we would scan their Gmail, Mint.com and scanned receipts
 if you have to purchase X, fine, but consider purchasing X from Y instead of Z. 
 etc. 
 
