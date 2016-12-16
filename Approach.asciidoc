@@ -1,1 +1,44 @@
-test
+The problem:
+“I try to shop responsibly but it’s so hard"
+“It’s too complicated to keep track of who is evil & what I should avoid & what I can buy"
+“Sometimes I’ve got no choice but to go to Wal-Mart"
+See e.g. http://www.informationclearinghouse.info/article24827.htm
+OK boycott FedEx... but does that mean I should use UPS? 
+Or are both equally bad?
+What if USPS is not a choice?
+How can we calibrate a better decision? 
+User stories:
+User trying to decide between Wal-Mart and Target. Are they equally bad? 
+User trying to decide between Perkins and Waffle House. 
+User trying to decide between Coke and Pepsi. 
+User in a specific location trying to make the best choice of a restaurant, market, gas station, coffee shop, etc. 
+User seeking after the fact insight into if/how their purchases reflect their values
+e.g. we would scan their Gmail, Mint.com and scanned receipts
+if you have to purchase X, fine, but consider purchasing X from Y instead of Z. 
+etc. 
+
+The app
+Essentially, an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life
+Available as mobile or online, API, etc
+Analytics-based with strong UX focus
+App could be tuned for degree of intrusiveness.
+Everything from once a year audits of finances, to real time coaching based on geolocation or interactive examination of prospective economic activity.  
+This is less about investment. Social screens are well understood. But many people don't have money to invest. It's more about daily economic decisions. 
+Assumptions
+
+There are distinctions within the 1%. Kochs, Coors, Adelsons, Marriott, vs. Ben & Jerry, Branson, Musk, Gates, Buffet. Even Coke v Pepsi. 
+
+We can quantify a social credit rating reflecting this. 
+
+The app would cover both channel (e.g. retailer) as well as product (e.g. potato chips)
+
+We would use:
+social screening data from investing firms (see http://www.alternet.org/culture/how-guide-christian-oriented-retailers-could-backfire-big-time)
+political contribution data
+voter scorecards
+interlocking directorate data (whorulesamerica & similar data sets)
+corporate and investment firm ownership 
+physical property ownership
+text analytics on news sites & social media sentiment
+mobile geolocation/geofencing
+transactional activity as seen in contactless e-receipts, email, scanned documents, and on aggregator sites such as Mint.com & Creditkarma
