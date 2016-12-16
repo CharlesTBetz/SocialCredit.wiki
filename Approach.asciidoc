@@ -56,7 +56,7 @@ The app is an always-on coach to help you make better economic decisions, reflec
 
 
 == Is this the same as a social screen?
-http://www.socialfunds.com/media/index.cgi/screening.htm[Social screens] are well understood. But many people don't have money to invest. This app more about daily economic decisions. Also, the concept of a "screen" is too binary. A screen is either pass or fail. We need a more nuanced approach, that aggregates various factors.
+http://www.socialfunds.com/media/index.cgi/screening.htm[Social screens] are well understood. But many people don't have money to invest. This app is more about daily economic decisions. Also, the concept of a "screen" is too binary. A screen is either pass or fail. We need a more nuanced approach, that aggregates various factors and accepts the fact that people's choices are often limited. Ongoing course corrections towards a preferred end are preferable to all-or-nothing perfection. When the perfection strategy fails (as it always does), demoralization and passivity sets in. 
 
 == Generating the analysis
 
