@@ -14,7 +14,7 @@ One can argue whether increasing inequality and political tyranny are inevitable
 
 The progressive movement is not without assets. I believe that a large majority of progressive people in the United States are aghast at the current situation and fearful for their families' future. This popular mass represents a considerable base of intelligent, motivated individuals with both talent and considerable economic surplus at their disposal. The problem is that, other than the electoral system, the avenues for collective action are fragmented into a wide array of interest groups. These groups can be effective on point issues, but (especially since the decline of the labor unions) there has been no broad-based, countervailing, general-interest force outside of the Democratic Party. 
 
-According to Wikipedia[can we cite us.gov here instead?], the U.S. economy is currently $16.78 trillion, of which roughly 70% is consumer-driven. This represents a massive leverage point of up to $12 trillion. Indeed, "vote with your dollar" is an old concept and, while boycotts have occasionally been effective tactically, as a strategy it has not to my knowledge resulted in structural change. However, I believe that a number of factors may be converging to increase potential effectiveness of a progressive, consumer-driven approach to eroding the power of the extreme, wealthy Right. 
+According to Wikipedia [can we cite us.gov here instead?], the U.S. economy is currently $16.78 trillion, of which roughly 70% is consumer-driven. This represents a massive leverage point of up to $12 trillion. Indeed, "vote with your dollar" is an old concept and, while boycotts have occasionally been effective tactically, as a stand-alone strategy it has not resulted in structural change. However, it seems that a number of factors may be converging to increase potential effectiveness of a progressive, consumer-driven approach to eroding the power of the politically-extreme, wealthy Right. For example, the boycotts against South African apartheid in the 1960s grew into 1980s divestment campaigns and finally international sanctions that created a progressive leap forward in the region.  
 
 *I propose building a state of the art platform based on social media, mobile technology, and data analytics, using current neuroscience and behavioral economics, with state of the art user experience design, to help people guide their everyday financial choices in an integrated fashion.* 
 
@@ -34,5 +34,4 @@ The current situation is grave. We owe it to ourselves and our families to explo
 
 
  
-
 
