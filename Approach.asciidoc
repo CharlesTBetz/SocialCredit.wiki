@@ -115,8 +115,7 @@ Your credit rating appears on your ad. Your local co-op probably can advertise f
 == UX details
 
 
-Notes
-Saw a Dykes to Watch Out For with Mo bemoaning how hard it was to keep track of what not to buy - searching for it
+
 
 == More notes on UX
 App could be tuned for degree of intrusiveness. Everything from once a year audits of finances, to real time coaching based on geolocation or interactive examination of prospective economic activity.  
@@ -138,4 +137,7 @@ The economic weight of this country's intelligentsia, and the weakness of "Real 
 * Nudge
 
 need more on behavioral econ, neurosci, etc
+
+== Notes
+_Saw a Dykes to Watch Out For with Mo bemoaning how hard it was to keep track of what not to buy - searching for it_
 
