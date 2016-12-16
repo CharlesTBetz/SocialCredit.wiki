@@ -13,14 +13,15 @@
 
 
 == User stories:
-User trying to decide between Wal-Mart and Target. Are they equally bad? 
-User trying to decide between Perkins and Waffle House. 
-User trying to decide between Coke and Pepsi. 
-User in a specific location trying to make the best choice of a restaurant, market, gas station, coffee shop, etc. 
-User seeking after the fact insight into if/how their purchases reflect their values
-e.g. we would scan their Gmail, Mint.com and scanned receipts
-if you have to purchase X, fine, but consider purchasing X from Y instead of Z. 
-etc. 
+
+* As a user of the application, I have to choose regularly between shopping at Target and Walmart. I have no other options. I want quick and simple guidance, given my values. Are both equally  bad? How can I know? 
+
+* Or Perkins and Waffle House. Or Coke and Pepsi. 
+
+* Job to be done: trying to make the best choice of a restaurant, market, gas station, coffee shop, etc. 
+
+* Job to be done: seeking insight into if/how their purchases reflect their values and how to improve over the next time period (week, month, year)
+
 
 The app
 Essentially, an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life
@@ -48,6 +49,10 @@ text analytics on news sites & social media sentiment
 mobile geolocation/geofencing
 transactional activity as seen in contactless e-receipts, email, scanned documents, and on aggregator sites such as Mint.com & Creditkarma
 
+
+e.g. we would scan their Gmail, Mint.com and scanned receipts
+if you have to purchase X, fine, but consider purchasing X from Y instead of Z. 
+etc. 
 
 Intellectual Influences
 Books:
