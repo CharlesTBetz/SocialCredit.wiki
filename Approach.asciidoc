@@ -52,11 +52,7 @@ Looking for a coffee shop? Let the app know. "Starbucks is right here, but I rec
 
 == Values
 
-Some will cringe at talk of credit rating, marketing, social media, apps. The argument is yes, we *are* using the master’s tools. turning the lemons we’ve been given (alienation, atomization) into something better. Users control their own data and privacy. 
 
-As far as the SocialCredit app is concerned economic decisions, there are no singular fatal flaws for either the customer or the corporation. Reality is multi-dimensional and the aggregrate rating reflects a wide variety of concerns, just like your consumer credit rating is based on multiple factors. Scoring is weighted and aggregated with an algorithm. Just like a real credit rating. This is the only way we can help people w/decisions like "Target vs Wal-Mart." Target isn't perfect, but in general it would score (e.g.) in the 600 range, while Wal-Mart is down around 450 (speculative examples). 
- 
-If you were traveling through a small town and had to stop at the Wal-Mart, so be it. The trouble from a behavioral economics point of view is the lack of a counteracting nudge, reminding you that you want to do that as little as possible.  
 
 In order to calculate a scalar credit rating, the application must be based on a clear set of values. Consumer credit ratings are based on a set of values such as "paying off debt reliably is good" and "seeking credit is b ad." A basic set of values for this app might be:
 
@@ -79,6 +75,13 @@ We are opposed to:
 In order for the app to work, we will have to quantify these values. Additionally, the application could be parameterized - people can tune for non-core concerns. Personally, I consider gun control and animal rights to be non-core; I have seen both of these issues divide progressives too many times. In the US, we need to be able to make common cause on the environment with hunters. Ultimately, some credible steering committee would be required to steward the core values and how they are translated into an algorithm.
 
 _Personal note: I was involved with the early Green Party platform. This ultimately resulted in far too lengthy and non-actionable work. This app will not get bogged down in minutiae. In my view, there is great value in a simple set of core values, and diminishing value in extensive, speculative policy formulation. If possible, the app's values should be based on existing value sets such as the http://www.un.org/en/universal-declaration-human-rights/[UN UDHR]._
+
+As far as the SocialCredit app is concerned economic decisions, there are no singular fatal flaws for either the customer or the corporation. Reality is multi-dimensional and the aggregrate rating reflects a wide variety of concerns, just like your consumer credit rating is based on multiple factors. Scoring is weighted and aggregated with an algorithm. Just like a real credit rating. This is the only way we can help people w/decisions like "Target vs Wal-Mart." Target isn't perfect, but in general it would score (e.g.) in the 600 range, while Wal-Mart is down around 450 (speculative examples). 
+ 
+If you were traveling through a small town and had to stop at the Wal-Mart, so be it. The trouble from a behavioral economics point of view is the lack of a counteracting nudge, reminding you that you want to do that as little as possible. This strategy of ongoing feedback and reinforcement, of closing the loop, is essential to the strategy. 
+
+Some will cringe at talk of credit ratings, marketing, social media, and apps. The argument is yes, we *are* using the master’s tools. We are turning the lemons we’ve been given (social alienation, the commodity society) into something better. Users control their own data and privacy with the app. Using it is not required.
+
 
 === Is this the same as a social screen?
 
