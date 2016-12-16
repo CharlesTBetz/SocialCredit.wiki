@@ -28,7 +28,7 @@ Looking for a coffee shop? Let the app know. "Starbucks is right here, but I rec
 
 * I have to choose regularly between shopping at Target and Walmart. I have no other options. I want quick and simple guidance, given my values. Are both equally  bad? How can I know? What about Perkins versus Waffle House? Or Coke and Pepsi? Starbucks versus a local coffee shop?
 
-* I often don't want to worry about making the best choice when I'm in the midst of a busy day. But I would be interested in getting feedback on some interval as to how I am doing. For example, what are the top 3 things I could stop buying (or places I could stop patronizing) to improve my score?
+* I don't want to worry about making the best choice when I'm in the midst of a busy day. But I would be interested in getting feedback as to how I am doing. For example, what are the top 3 things I could stop buying (or places I could stop patronizing) to improve my score?
 
 * I might be interested in various entertaining incentives (gamification). For example, if my decisions changed to route my money away from Koch Industries, I might get points to a "Koch-busters" leader-board. Winners of various leader boards would get coupons and discounts from more progressive retailers (such as featured in donegood.co). 
 
