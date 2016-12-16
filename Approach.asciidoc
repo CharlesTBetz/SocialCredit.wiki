@@ -1,3 +1,13 @@
+== Scenario
+
+So, you shop somewhere. Or you buy a product you haven't seen before. The business you just patronized thinks they have a “new customer” and they value this highly. Creating new customers is expensive, 7x more than retaining a customer. However, you get an email from the app saying, “We noticed you purchased X from Y. Did you know…"
+
+You advise the merchant (or not) of your intent not to do further business w/them. A simple button press will do it. 
+
+Or, you can ask the app to examine a potential purchase, just as Evernote can clip, you could clip a potential page with your purchases teed up and get feedback in a few minutes on the implications of your purchases. Or right click on a product or brand in a browser.
+
+Looking for a coffee shop? Let the app know. "Starbucks is right here, but I recommend a locally owned shop half a block further down." 
+
 == Hypothesis
 
 The aggregating economic decisions of even 20 million consumers, if nudged towards an end, could have a big impact on the market. Competition at the margins could drive corporate behavior. P&L managers scratching for that 0.25 basis point increase lose their bonus. Could start to move stock valuations and bring pressure to bear on the 1% where it hurts.  Leverage.
@@ -99,19 +109,6 @@ Additionally, the application could be parameterized - people can tune for non-c
 
 _Personal note: I was involved with the early Green Party platform. This ultimately resulted in far too lengthy and non-actionable work. This app will not get bogged down in minutiae. In my view, there is great value in a simple set of core values, and diminishing value in extensive, speculative policy formulation._
 
-== Scenario
-
-So, you shop somewhere. The business you just patronized thinks they have a “new customer” and they value this highly. Creating new customers is expensive, 7x more than retaining a customer. 
-
-However, you get an email from the app saying, “We noticed you purchased X from Y. Did you know…"
-
-You advise the merchant (or not) of your intent not to do further business w/them. 
-
-Or, you can ask the app to examine a potential purchase, just as Evernote can clip, you could clip a potential page with your purchases teed up and get feedback in a few minutes on the implications of your purchases. 
-
-Or right click on a product or brand in a browser.
-
-Looking for a coffee shop? Let the app know. "Starbucks is right here, but I recommend a locally owned shop half a block further down."
 
 
 == The business model
