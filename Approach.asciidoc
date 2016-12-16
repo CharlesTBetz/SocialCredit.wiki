@@ -1,4 +1,15 @@
-== Hypothesis 
+
+== Key assumptions
+
+There are distinctions within the 1%. Some are extreme right wingers who appear to favor a single-party state in the US, with no controls on corporate power, and no social safety net. Charles and David Koch and their network of right wing political funds are perhaps the pre-eminent example. Other economic leaders are more benign: Warren Buffet, Bill Gates, Elon Musk. At a corporate level, some corporations do take courageous stands on issues like LGBT recognition, and are attacked from the Right for doing this. Also, there are local alternatives to be supported in many cities. 
+
+We can quantify a social credit rating for the business organization aggregating and reflecting their values. It will be a 300-900 point score just like consumer credit rating. The app would cover both channel (e.g. Target the retailer) as well as product (e.g. Pringle's potato chips). By enabling people to easily apply the credit rating to their daily economic decisions, we would start to drive and exploit divisions among the wealthy, through exerting leverage via the channel they understand best.
+
+A company with a poor history of union issues, but a strong LGBT stance, is still preferable to patronize compared to a company that is bad on both, and sometimes the consumer has to choose between those limited options. Oil companies are bad, but they can be ranked as well. Perhaps it's better to buy gas at a Shell or BP station, or a local provider, and avoid the Exxon station down the street. But without analytics and a feedback mechanism, the consumer is powerless. 
+
+The market economy requires certain information to function. Business agreements, valuations, partnerships are announced as part of corporate strategies to boost reputation, image, and value. To a large degree, the "free market" system cannot fight the strategy suggested here without disabling itself.
+
+== Core hypothesis 
 
 * 65.8 million: Clinton popular vote
 * 13.2 million: Sanders primary vote
@@ -43,15 +54,6 @@ Looking for a coffee shop? Let the app know. "Starbucks is right here, but I rec
 
 The app is an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life. It will be available as mobile, Web, and as an API (for other applications to build off of). 
 
-== Key assumptions
-
-There are distinctions within the 1%. Some are extreme right wingers who appear to favor a single-party state in the US, with no controls on corporate power, and no social safety net. Charles and David Koch and their network of right wing political funds are perhaps the pre-eminent example. Other economic leaders are more benign: Warren Buffet, Bill Gates, Elon Musk. At a corporate level, some corporations do take courageous stands on issues like LGBT recognition, and are attacked from the Right for doing this. Also, there are local alternatives to be supported in many cities. 
-
-We can quantify a social credit rating for the business organization aggregating and reflecting their values. It will be a 300-900 point score just like consumer credit rating. The app would cover both channel (e.g. Target the retailer) as well as product (e.g. Pringle's potato chips). By enabling people to easily apply the credit rating to their daily economic decisions, we would start to drive and exploit divisions among the wealthy, through exerting leverage via the channel they understand best.
-
-A company with a poor history of union issues, but a strong LGBT stance, is still preferable to patronize compared to a company that is bad on both, and sometimes the consumer has to choose between those limited options. Oil companies are bad, but they can be ranked as well. Perhaps it's better to buy gas at a Shell or BP station, or a local provider, and avoid the Exxon station down the street. But without analytics and a feedback mechanism, the consumer is powerless. 
-
-The market economy requires certain information to function. Business agreements, valuations, partnerships are announced as part of corporate strategies to boost reputation, image, and value. To a large degree, the "free market" system cannot fight the strategy suggested here without disabling itself.
 
 == Is this the same as a social screen?
 http://www.socialfunds.com/media/index.cgi/screening.htm[Social screens] are well understood. But many people don't have money to invest. This app more about daily economic decisions. Also, the concept of a "screen" is too binary. A screen is either pass or fail. We need a more nuanced approach, that aggregates various factors.
