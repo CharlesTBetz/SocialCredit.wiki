@@ -2,7 +2,7 @@
 
 Social Credit Rating is a working name for this project. This initiative is intended to function as:
 
-_An always-on coach to help your daily economic decisions reflect both your social values and the realities of your life._
+_An always-on coach to help your daily economic decisions reflect your social values within the realities of your life._
 
 == Rationale
 
