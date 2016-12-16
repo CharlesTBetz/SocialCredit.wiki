@@ -69,26 +69,26 @@ If you were traveling through a small town and had to stop at the Wal-Mart, so b
 
 == Values and philosophy
 
-This is a progressive app. We believe that:
+Unlike Buycott, we are not interested in a values-free approach. This is a progressive app. We believe that:
 
-- Human existence is a good thing
-- The human race is worth saving
-- We should seek the greatest good of the greatest number
-- The UN Declaration of Human Rights is a good starting point
-- Global warming is an existential threat
-- Wealth and income inequality have reached unacceptable ratios
-- The US has an unpaid debt to its black citizens
-- The human race thrives when women are empowered
-- Racism, sexism, homophobia, and other forms of structural oppression are to be opposed
+* Human existence is a good thing
+* The human race is worth saving
+* We should seek the greatest good of the greatest number
+* The UN Declaration of Human Rights is a good starting point
+* Education and freedom of the press are critical for democracy
+* Global warming is an existential threat
+* Wealth and income inequality have reached unacceptable ratios
+* The US has an unpaid debt to its black citizens
+* The human race thrives when women are empowered
+* Racism, sexism, homophobia, and other forms of structural oppression are to be opposed
 
 We are opposed to:
 
-- The Republican Party of the US and its supporters
-- Charles and David Koch and their political network
+* The Republican Party of the US and its supporters
+* Charles and David Koch and their political network
 
-We believe that the opportunity is asymmetric. There will probably be a right wing copycat. But it will not be as numerous or effective. 
+In order for the app to work, we will have to quantify these values. 
 
-Not interested in a values-free app. 
 
 Scenario
 
@@ -127,6 +127,9 @@ Governance
 
 == strategy
 Start in a city...?
+
+We believe that the opportunity is asymmetric. There will probably be a right wing copycat. But it will not be as numerous or effective. 
+
 
 == References (deeper reading)
 
