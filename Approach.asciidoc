@@ -107,6 +107,7 @@ To generate the corporate social credit rating, we would use:
 * text analytics on news sites & social media sentiment
 * mobile geolocation/geofencing
 * voluntarily released tax information
+* social and environmental audits
 
 The consumer would also have a social credit rating, driven by their economic interactions with the corporations. To derive their social credit, we would examine their transactional activity:
 
