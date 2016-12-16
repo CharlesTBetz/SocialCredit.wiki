@@ -36,13 +36,14 @@ Looking for a coffee shop? Let the app know. "Starbucks is right here, but I rec
 
 == The app
 
-The app is an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life. It will be available as mobile, Web, and as an API (for other applications to build off of). This is not (at first) about investment. http://www.socialfunds.com/media/index.cgi/screening.htm[Social screens] are well understood. But many people don't have money to invest. It's more about daily economic decisions. 
+The app is an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life. It will be available as mobile, Web, and as an API (for other applications to build off of). 
 
 == Key assumptions
 
-There are distinctions within the 1%. Kochs, Coors, Adelsons, Marriott, vs. Ben & Jerry, Branson, Musk, Gates, Buffet. Even Coke v Pepsi. We can quantify a social credit rating for the corporation reflecting this. It will be a 300-900 point score just like consumer credit ratings, unless there are IP issues with the credit bureaus on this. 
+There are distinctions within the 1%. Kochs, Coors, Adelsons, Marriott, vs. Ben & Jerry, Branson, Musk, Gates, Buffet. Even Coke v Pepsi. Some corporations have taken courageous stands on issues like LGBT recognition, and are being attacked from the Right for doing this. Also, there are local alternatives to be supported in many cities. We can quantify a social credit rating for the business organization aggregating and reflecting their values. It will be a 300-900 point score just like consumer credit rating. The app would cover both channel (e.g. Target the retailer) as well as product (e.g. Pringle's potato chips)
 
-The app would cover both channel (e.g. Target the retailer) as well as product (e.g. Pringle's potato chips)
+== Is this the same as a social screen?
+http://www.socialfunds.com/media/index.cgi/screening.htm[Social screens] are well understood. But many people don't have money to invest. It's more about daily economic decisions. Also, the concept of a "screen" is too binary. A screen is either pass or fail. We need a more nuanced approach, that aggregates various factors. A company with a poor history of union issues, but a strong LGBT stance, is still preferable to patronize compared to a company that is bad on both, and sometimes the consumer has to choose between those limited options. 
 
 == Generating the analysis
 
