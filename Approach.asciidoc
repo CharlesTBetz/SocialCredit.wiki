@@ -21,7 +21,6 @@
 
 * Job to be done: seeking insight into if/how their purchases reflect their values and how to improve over the next time period (week, month, year)
 
-
 == The app
 
 The app is an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life. It will be available as mobile, Web, and as an API (for other applications to build off of). This is not (at first) about investment. http://www.socialfunds.com/media/index.cgi/screening.htm[Social screens] are well understood. But many people don't have money to invest. It's more about daily economic decisions. 
@@ -55,18 +54,21 @@ The consumer would also have a social credit rating, driven by their economic in
 * scanned documents
 * aggregator sites such as Mint.com & Creditkarma
 
-
+== Output/interface
 if you have to purchase X, fine, but consider purchasing X from Y instead of Z. 
 etc. 
 
-The philosophy (how to market this)
+== Values
 Some will cringe at talk of credit rating, marketing, social media, apps. The argument is yes, we *are* using the master’s tools. turning the lemons we’ve been given (alienation, atomization) into something better. 
 
 We're using our own data - privacy & control
 
-There are few or no fatal flaws. Scoring is weighted and aggregated with an algorithm. Just like a real credit rating. This is the only way we can help people w/decisions like "Target vs Wal-Mart."
+In your economic decisions, there are no singular fatal flaws for either the customer or the corporation. Reality is multi-dimensional and the aggregrate rating reflects a wide variety of concerns, just like your consumer credit rating is based on multiple factors. Scoring is weighted and aggregated with an algorithm. Just like a real credit rating. This is the only way we can help people w/decisions like "Target vs Wal-Mart." Target isn't perfect, but in general it would score (e.g.) in the 600 range, while Wal-Mart is down around 450 (speculative examples). 
+ 
+If you were traveling through a small town and had to stop at the Wal-Mart, so be it. The trouble from a behavioral econ point of view is the lack of a counteracting nudge that you want to do that as little as possible.  
 
-Deeper philosophy
+== Values and philosophy
+
 This is a progressive app. We believe that:
 
 - Human existence is a good thing
