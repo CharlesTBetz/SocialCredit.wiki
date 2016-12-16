@@ -95,6 +95,9 @@ We are opposed to:
 
 In order for the app to work, we will have to quantify these values. 
 
+Additionally, the application could be parameterized - people can tune for non-core concerns. Personally, I consider gun control and animal rights to be non-core; I have seen both of these issues divide progressives too many times. In the US, we need to be able to make common cause on the environment with hunters. 
+
+_Personal note: I was involved with the early Green Party platform. This ultimately resulted in far too lengthy and non-actionable work. This app will not get bogged down in minutiae. In my view, there is great value in a simple set of core values, and diminishing value in extensive, speculative policy formulation._
 
 == Scenario
 
@@ -112,12 +115,12 @@ Looking for a coffee shop? Let the app know. "Starbucks is right here, but I rec
 
 
 == The business model
-Advertising-based, sliding scale based on credit rating.
-Your credit rating appears on your ad. 
-We’ll take money from anyone, Even the Kochs with their 000 social credit score. They pay proportionately… ;-)
 
-UX philosophy
-Parameterized - people can tune for non-core concerns. 
+The application would be advertising-based, with a sliding scale based on credit rating.
+Your credit rating appears on your ad. Your local co-op probably can advertise for free. But we’ll take money from anyone, Even the Kochs with their score of 300. Anyone with a score that low pays proportionately, somewhere around a thousand dollars an eyeball.
+
+== UX details
+
 
 Notes
 Saw a Dykes to Watch Out For with Mo bemoaning how hard it was to keep track of what not to buy - searching for it
@@ -125,7 +128,8 @@ Saw a Dykes to Watch Out For with Mo bemoaning how hard it was to keep track of 
 == More notes on UX
 App could be tuned for degree of intrusiveness. Everything from once a year audits of finances, to real time coaching based on geolocation or interactive examination of prospective economic activity.  
 
-Governance
+== Governance
+Some steering committee would be required to steward the core values and how they are translated into an algorithm.
 
 == strategy
 Start in a city...?
