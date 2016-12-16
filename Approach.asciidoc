@@ -24,11 +24,7 @@
 
 == The app
 
-The app is an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life. It will be available as mobile, Web, and as an API (for other applications to build off of). 
-
-* Analytics-based with strong UX focus
-
-** This is less about investment. Social screens are well understood. But many people don't have money to invest. It's more about daily economic decisions. 
+The app is an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life. It will be available as mobile, Web, and as an API (for other applications to build off of). This is not (at first) about investment. http://www.socialfunds.com/media/index.cgi/screening.htm[Social screens] are well understood. But many people don't have money to invest. It's more about daily economic decisions. 
 
 == Key assumptions
 
