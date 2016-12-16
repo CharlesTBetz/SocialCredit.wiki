@@ -9,7 +9,7 @@
 * OK so I read http://www.informationclearinghouse.info/article24827.htm[this article] and decide to boycott FedEx... but does that mean I should use UPS? 
 * Or are both https://www.amazon.com/Big-Brown-Lie-Services-Teamster/dp/0971869723[equally bad]?
 * What if USPS is not a choice?
-* How can we calibrate a better decision? 
+* If not a perfect decision, *how can we at least make a better one*?? 
 
 == User stories:
 
