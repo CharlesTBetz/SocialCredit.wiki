@@ -25,6 +25,7 @@
 == The app
 
 The app is an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life. It will be available as mobile, Web, and as an API (for other applications to build off of). 
+
 * Analytics-based with strong UX focus
 * App could be tuned for degree of intrusiveness.
 ** Everything from once a year audits of finances, to real time coaching based on geolocation or interactive examination of prospective economic activity.  
@@ -35,6 +36,8 @@ The app is an always-on coach to help you make better economic decisions, reflec
 There are distinctions within the 1%. Kochs, Coors, Adelsons, Marriott, vs. Ben & Jerry, Branson, Musk, Gates, Buffet. Even Coke v Pepsi. We can quantify a social credit rating for the corporation reflecting this. It will be a 300-900 point score just like consumer credit ratings, unless there are IP issues with the credit bureaus on this. 
 
 The app would cover both channel (e.g. Target the retailer) as well as product (e.g. Pringle's potato chips)
+
+== Generating the analysis
 
 To generate the corporate social credit rating, we would use:
 
