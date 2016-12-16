@@ -1,14 +1,4 @@
-== Scenario
-
-So, you shop somewhere. Or you buy a product you haven't seen before. The business you just patronized thinks they have a “new customer” and they value this highly. Creating new customers is expensive, 7x more than retaining a customer. However, you get an email from the app saying, “We noticed you purchased X from Y. Did you know…"
-
-You advise the merchant (or not) of your intent not to do further business w/them. A simple button press will do it. 
-
-Or, you can ask the app to examine a potential purchase, just as Evernote can clip, you could clip a potential page with your purchases teed up and get feedback in a few minutes on the implications of your purchases. Or right click on a product or brand in a browser.
-
-Looking for a coffee shop? Let the app know. "Starbucks is right here, but I recommend a locally owned shop half a block further down." 
-
-== Hypothesis
+== Hypothesis 
 
 The aggregating economic decisions of even 20 million consumers, if nudged towards an end, could have a big impact on the market. Competition at the margins could drive corporate behavior. P&L managers scratching for that 0.25 basis point increase lose their bonus. Could start to move stock valuations and bring pressure to bear on the 1% where it hurts.  Leverage.
 
@@ -27,15 +17,26 @@ Need views of economic & market professionals on this hypothesis.
 * What if USPS is not a choice?
 * If not a perfect decision, *how can we at least make a better one*?? 
 
+== Scenario
+
+So, you shop somewhere. Or you buy a product you haven't seen before. The business you just patronized thinks they have a “new customer” and they value this highly. Creating new customers is expensive, 7x more than retaining a customer. However, you get an email from the app saying, “We noticed you purchased X from Y. Did you know…"
+
+You advise the merchant (or not) of your intent not to do further business w/them. A simple button press will do it. 
+
+Or, you can ask the app to examine a potential purchase, just as Evernote can clip, you could clip a potential page with your purchases teed up and get feedback in a few minutes on the implications of your purchases. Or right click on a product or brand in a browser.
+
+Looking for a coffee shop? Let the app know. "Starbucks is right here, but I recommend a locally owned shop half a block further down." 
+
+
 == User stories:
 
-* As a user of the application, I have to choose regularly between shopping at Target and Walmart. I have no other options. I want quick and simple guidance, given my values. Are both equally  bad? How can I know? 
+* I have to choose regularly between shopping at Target and Walmart. I have no other options. I want quick and simple guidance, given my values. Are both equally  bad? How can I know? What about Perkins versus Waffle House? Or Coke and Pepsi? Starbucks versus a local coffee shop?
 
-* Or Perkins and Waffle House. Or Coke and Pepsi. 
+* I often don't want to worry about making the best choice when I'm in the midst of a busy day. But I would be interested in getting feedback on some interval as to how I am doing. For example, what are the top 3 things I could stop buying (or places I could stop patronizing) to improve my score?
 
-* Job to be done: trying to make the best choice of a restaurant, market, gas station, coffee shop, etc. 
+* I might be interested in various entertaining incentives (gamification). For example, if my decisions changed to route my money away from Koch Industries, I might get points to a "Koch-busters" leader-board. Winners of various leader boards would get coupons and discounts from more progressive retailers (such as featured in donegood.co). 
 
-* Job to be done: seeking insight into if/how their purchases reflect their values and how to improve over the next time period (week, month, year)
+
 
 == The app
 
@@ -140,4 +141,8 @@ need more on behavioral econ, neurosci, etc
 
 == Notes
 _Saw a Dykes to Watch Out For with Mo bemoaning how hard it was to keep track of what not to buy - searching for it_
+
+Possibility of introducing users to each other geographically -- some kind of meetup to discuss local initiatives, purchasing issues, start coops, etc?
+
+
 
