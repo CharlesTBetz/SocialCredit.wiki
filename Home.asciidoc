@@ -16,9 +16,9 @@ The progressive movement is not without assets. I believe that a large majority 
 
 According to Wikipedia [can we cite us.gov here instead?], the U.S. economy is currently $16.78 trillion, of which roughly 70% is consumer-driven. This represents a massive leverage point of up to $12 trillion. Indeed, "vote with your dollar" is an old concept and, while boycotts have occasionally been effective tactically, as a stand-alone strategy it has not resulted in structural change. However, it seems that a number of factors may be converging to increase potential effectiveness of a progressive, consumer-driven approach to eroding the power of the politically-extreme, wealthy Right. For example, the boycotts against South African apartheid in the 1960s grew into 1980s divestment campaigns and finally international sanctions that created a progressive leap forward in the region.  
 
-*I propose building a state of the art platform based on social media, mobile technology, and data analytics, using current neuroscience and behavioral economics, with state of the art user experience design, to help people guide their everyday financial choices in an integrated fashion.* 
+*I propose building a state of the art platform based on social media, mobile technology, and data analytics, using current neuroscience and behavioral economics, with state of the art user experience design, to help people guide their everyday financial choices in an integrated fashion toward expression of their progressive values.* 
 
-Think about the potential. If millions of people were being https://www.amazon.com/Nudge-Improving-Decisions-Health-Happiness/dp/014311526X[nudged] on a daily, weekly, or monthly basis to make even marginally better decisions for the sake of the planet and society, that would start to add up into real impacts. Product lines sales, retail traffic, and stock prices would move according to the values of the app users. *We exert continuous, sustained pressure on the economy itself, and hit the Right where it hurts, through the daily decisions of millions of consumers who need to do nothing more than seek guidance from one easy to use app.* 
+Think about the potential. If millions of people were being https://www.amazon.com/Nudge-Improving-Decisions-Health-Happiness/dp/014311526X[nudged] on a daily, weekly, or monthly basis to make even marginally better decisions for the sake of the planet and society, that would start to add up into real impacts. Product lines sales, retail traffic, and stock prices would move according to the values of the app users. *We exert continuous, sustained pressure on the economy itself, and hit the Right where it hurts, through the daily decisions of millions of consumers who need to do nothing more than seek guidance from this easy-to-use app.* 
 
 This effort would be run with modern digital http://dm-academy.github.io/aitm/aitm-instructor.html#_chapter_4_product_management[product development techniques], focusing on value, usability, and feasibility. It may well be that there are fatal flaws. After thinking about the idea for about two years and discussing it with a wide variety of intelligent and credentialed people, I have yet to find any. I think the idea is at least worth placing a bet on.
 
@@ -34,4 +34,3 @@ The current situation is grave. We owe it to ourselves and our families to explo
 
 
  
-
