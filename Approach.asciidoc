@@ -27,8 +27,7 @@
 The app is an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life. It will be available as mobile, Web, and as an API (for other applications to build off of). 
 
 * Analytics-based with strong UX focus
-* App could be tuned for degree of intrusiveness.
-** Everything from once a year audits of finances, to real time coaching based on geolocation or interactive examination of prospective economic activity.  
+
 ** This is less about investment. Social screens are well understood. But many people don't have money to invest. It's more about daily economic decisions. 
 
 == Key assumptions
@@ -130,5 +129,8 @@ Parameterized - people can tune for non-core concerns.
 
 Notes
 Saw a Dykes to Watch Out For with Mo bemoaning how hard it was to keep track of what not to buy - searching for it
+
+== More notes on UX
+App could be tuned for degree of intrusiveness. Everything from once a year audits of finances, to real time coaching based on geolocation or interactive examination of prospective economic activity.  
 
 Governance
