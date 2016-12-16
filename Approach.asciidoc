@@ -1,13 +1,17 @@
-The problem:
-“I try to shop responsibly but it’s so hard"
-“It’s too complicated to keep track of who is evil & what I should avoid & what I can buy"
-“Sometimes I’ve got no choice but to go to Wal-Mart"
+== The problem with "vote with your dollar."
+
+* “I try to shop responsibly but it’s so hard"
+* “It’s too complicated to keep track of who is evil & what I should avoid & what I can buy"
+* “Sometimes I’ve got no choice but to go to Wal-Mart"
 See e.g. http://www.informationclearinghouse.info/article24827.htm
-OK boycott FedEx... but does that mean I should use UPS? 
-Or are both equally bad?
-What if USPS is not a choice?
-How can we calibrate a better decision? 
-User stories:
+
+* OK boycott FedEx... but does that mean I should use UPS? 
+* Or are both equally bad?
+* What if USPS is not a choice?
+* How can we calibrate a better decision? 
+
+
+== User stories:
 User trying to decide between Wal-Mart and Target. Are they equally bad? 
 User trying to decide between Perkins and Waffle House. 
 User trying to decide between Coke and Pepsi. 
