@@ -92,7 +92,6 @@ http://www.socialfunds.com/media/index.cgi/screening.htm[Social screens] are wel
 The app is an always-on coach to help you make better economic decisions, reflecting both your social values and the realities of your life. It will be available as mobile, Web, and as an API (for other applications to build off of). 
 
 
- 
 
 === Generating the analysis
 
@@ -126,6 +125,12 @@ There would be several output channels for the app:
 * Web
 
 The app could be tuned for degree of intrusiveness. Everything from once a year audits of finances, to real time coaching based on geolocation or interactive examination of prospective economic activity.  
+
+=== Gamification
+
+Gamification is a potential interesting angle, requiring some careful thought and design. 
+
+image:https://github.com/CharlesTBetz/SocialCredit/blob/master/img/SocCred-game.png[game,500,,float="right"]
 
 
 == The business model
